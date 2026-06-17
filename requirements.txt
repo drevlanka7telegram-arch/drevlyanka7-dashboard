@@ -1,0 +1,3 @@
+# Minimal requirements
+tkinter (built-in with Python)
+sqlite3 (built-in)
